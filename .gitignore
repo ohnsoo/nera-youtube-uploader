@@ -1,0 +1,9 @@
+.env
+node_modules/
+.youtube-tokens/
+.openclaw/
+*.log
+*.token
+*.json.bak
+/tmp/
+.DS_Store
